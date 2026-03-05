@@ -1,0 +1,40 @@
+services:
+  db:
+    image: mysql:8.4
+    container_name: "seoaudit-db"
+    environment:
+      - MYSQL_ROOT_PASSWORD=root
+      - MYSQL_DATABASE=seoaudit
+      - MYSQL_USER=seoaudit
+      - MYSQL_PASSWORD=seoaudit
+    networks:
+      - seoaudit_network
+
+  app:
+    build: .
+    container_name: "seoaudit-app"
+    ports:
+      - "${SEOAUDIT_PORT:-9000}:9000"
+    depends_on:
+      - db
+    command: sh -c "/bin/wait && /app/seoaudit"
+    environment:
+      - WAIT_HOSTS=db:3306
+      - WAIT_TIMEOUT=300
+      - WAIT_SLEEP_INTERVAL=30
+      - WAIT_HOST_CONNECT_TIMEOUT=30
+      # SEOAudit config overrides
+      # - SEOAUDIT_SERVER_HOST=${SEOAUDIT_SERVER_HOST:-0.0.0.0}
+      # - SEOAUDIT_SERVER_PORT=${SEOAUDIT_INTERNAL_PORT:-9000}
+      # - SEOAUDIT_SERVER_URL=${SEOAUDIT_SERVER_URL:-http://localhost:${SEOAUDIT_PORT:-9000}}
+      # - SEOAUDIT_DATABASE_SERVER=${SEOAUDIT_DB_SERVER:-db}
+      # - SEOAUDIT_DATABASE_PORT=${SEOAUDIT_DB_PORT:-3306}
+      # - SEOAUDIT_DATABASE_USER=${SEOAUDIT_DB_USER:-seoaudit}
+      # - SEOAUDIT_DATABASE_PASSWORD=${SEOAUDIT_DB_PASSWORD:-seoaudit}
+      # - SEOAUDIT_DATABASE_DATABASE=${SEOAUDIT_DB_NAME:-seoaudit}
+    networks:
+      - seoaudit_network
+
+networks:
+  seoaudit_network:
+    driver: bridge
