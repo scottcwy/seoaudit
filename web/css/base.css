@@ -12,7 +12,12 @@ body {
 	color: var(--primary-color);
 	margin:0;
 	text-rendering: optimizeLegibility;
-	cursor: crosshair;
+	cursor: default;
+	letter-spacing: normal;
+	background-image:
+		linear-gradient(color-mix(in oklch, var(--foreground) 5%, transparent) 1px, transparent 1px),
+		linear-gradient(90deg, color-mix(in oklch, var(--foreground) 5%, transparent) 1px, transparent 1px);
+	background-size: 2rem 2rem;
 }
 
 p {
@@ -43,28 +48,34 @@ ul li:last-child {
 }
 
 a {
-	border-bottom: 1px dotted var(--primary-color);
+	border-bottom: 1px solid color-mix(in oklch, var(--primary-color) 40%, transparent);
 	color: var(--primary-color);
 	text-decoration: none;
 	cursor: pointer;
+	text-underline-offset: .18rem;
 }
 
 a:hover {
-	border-bottom: 1px solid var(--primary-color);
+	border-bottom-color: var(--primary);
+	color: var(--primary);
 }
 
 a.icon-link {
 	display: inline-block;
 	padding: calc(calc(var(--line-height) / 2) - 2px);
-	border: 1px dotted var(--primary-color);
-	border-radius: 50px;
+	border: 1px solid var(--border);
+	border-radius: 999px;
 	margin-top: calc(0px - calc(var(--line-height) / 2));
+	background-color: var(--card);
+	box-shadow: var(--shadow-sm);
 }
 
 a.icon-link:hover {
-	border: 1px solid var(--primary-color);
+	border: 1px solid var(--border);
 	opacity: 1;
 	background-color: var(--highlight-color);
+	color: var(--secondary-foreground);
+	transform: translateY(-1px);
 }
 
 a.icon-link svg {
@@ -80,11 +91,15 @@ a.borderless {
 	border: none;
 }
 
+svg {
+	fill: currentColor;
+}
+
 input {
 	font-family: var(--main-fontfamily);
 	font-size: inherit;
 	font-weight: 300;
-	border: 1px solid var(--primary-color);
+	border: 1px solid var(--border);
 	padding: calc(var(--line-height) / 2) .5rem;
 	display: block;
 	margin-bottom: var(--line-height);
@@ -92,21 +107,26 @@ input {
 	max-width: 100%;
 	box-sizing: border-box;
 	background-color: var(--light-bg-color);
-	border-radius: 0;
+	border-radius: calc(var(--radius) - 4px);
 	line-height: calc(var(--line-height) - 2px);
 	color: inherit;
+	box-shadow: var(--shadow-sm);
+}
+
+input:focus,
+select:focus {
+	border-color: var(--ring);
+	box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring) 35%, transparent);
+	outline: 0;
 }
 
 input[type="submit"], .button {
-	background: var(--secondary-color);
-	border-top: 1px solid var(--primary-color);
-	border-left: 1px solid var(--primary-color);
-	border-bottom: 2px solid var(--primary-color);
-	border-right: 2px solid var(--primary-color);
-	border-radius: 0;
-	color: var(--primary-color);
+	background: var(--primary);
+	border: 1px solid var(--border);
+	border-radius: calc(var(--radius) - 4px);
+	color: var(--primary-foreground);
 	cursor: pointer;
-	font-weight: normal;
+	font-weight: 400;
 	margin-left: 0;
 	margin-top: var(--line-height);
 	width: auto;
@@ -114,11 +134,14 @@ input[type="submit"], .button {
 	text-align: center;
 	min-width: 10rem;
 	line-height: calc(var(--line-height) - 3px);
+	box-shadow: var(--shadow-md);
 }
 
 input[type="submit"]:hover, .button:hover {
-	box-shadow: 2px 2px 0 black;
-	background-color: var(--highlight-color);
+	box-shadow: var(--shadow-lg);
+	background-color: var(--secondary);
+	color: var(--secondary-foreground);
+	transform: translateY(-1px);
 }
 
 label {
@@ -132,8 +155,9 @@ label.checkbox {
 }
 
 h2 {
-	font-size: 1.2rem;
-	font-weight: normal;
+	font-family: var(--secondary-fontfamily);
+	font-size: 1.25rem;
+	font-weight: 600;
 	line-height: var(--line-height);
 	margin: 0;
 }
@@ -143,27 +167,29 @@ h2 svg {
 }
 
 button {
+	font-family: var(--main-fontfamily);
 	cursor: pointer;
 	font-size: inherit;
 	padding: .5rem 1rem;
+	border-radius: calc(var(--radius) - 4px);
 }
 
 summary {
 	background: var(--secondary-color);
-	border-top: 1px solid var(--primary-color);
-	border-left: 1px solid var(--primary-color);
-	border-bottom: 2px solid var(--primary-color);
-	border-right: 2px solid var(--primary-color);
+	border: 1px solid var(--border);
+	border-radius: calc(var(--radius) - 4px);
 	cursor: pointer;
 	padding: calc(var(--line-height) / 2) 1.5rem;
 	width: 15rem;
 	line-height: calc(var(--line-height) - 2px);
+	box-shadow: var(--shadow-sm);
 }
 
 summary:hover {
     background-color: var(--highlight-color);
+	color: var(--secondary-foreground);
 	border-bottom-style: solid;
-	box-shadow: 2px 2px 0 black;
+	box-shadow: var(--shadow-md);
 }
 
 details[open] {
@@ -181,7 +207,9 @@ details {
 
 details ul {
 	background-color: var(--secondary-color);
-	border: 1px solid var(--primary-color);
+	border: 1px solid var(--border);
+	border-radius: calc(var(--radius) - 2px);
+	box-shadow: var(--shadow-lg);
 	width: 80%;
 	margin: 0 0 0 -1.5rem;
 	position:absolute;
@@ -200,13 +228,14 @@ details ul li a {
 
 details ul li a:hover {
 	background-color: var(--highlight-color);
+	color: var(--secondary-foreground);
 	border: none;
 }
 
 select {
-    background-color: inherit;
+    background-color: var(--light-bg-color);
 	color: inherit;
-    border: 1px solid var(--primary-color);
+    border: 1px solid var(--border);
     display: inline-block;
     font: inherit;
     line-height: 1.625em;
@@ -218,8 +247,9 @@ select {
     -webkit-appearance: none;
     -moz-appearance: none;
     width: 25rem;
-	border-radius: 0;
+	border-radius: calc(var(--radius) - 4px);
 	cursor: pointer;
+	box-shadow: var(--shadow-sm);
     
     
     background-image:
@@ -239,8 +269,8 @@ select {
 
 select:focus {
   background-image:
-    linear-gradient(45deg, green 50%, transparent 50%),
-    linear-gradient(135deg, transparent 50%, green 50%),
+    linear-gradient(45deg, var(--ring) 50%, transparent 50%),
+    linear-gradient(135deg, transparent 50%, var(--ring) 50%),
     linear-gradient(to right, var(--primary-color), var(--primary-color));
   background-position:
     calc(100% - 15px) 1em,
@@ -251,7 +281,7 @@ select:focus {
     5px 5px,
     1px 1.5em;
   background-repeat: no-repeat;
-  border-color: green;
+  border-color: var(--ring);
   outline: 0;
 }
 

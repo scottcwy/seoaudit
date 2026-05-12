@@ -1,22 +1,31 @@
 .logo {
 	background-color: var(--primary-color);
+	border: 1px solid var(--border);
+	border-radius: calc(var(--radius) - 6px);
 	font-family: var(--secondary-fontfamily);
 	font-size: 1rem;
 	font-weight: 600;
-	letter-spacing: .1rem;
-	display: inline;
+	letter-spacing: normal;
+	display: inline-flex;
+	align-items: center;
 	line-height: 1rem;
 	margin-top: -.5rem;
-	padding: .5rem 6rem .5rem .5rem;
 	text-decoration: none;
+	box-shadow: var(--shadow-sm);
+	box-sizing: border-box;
 }
 
 .logo a {
+	align-items: center;
 	color: var(--main-bg-color);
+	display: inline-flex;
+	min-height: 2.75rem;
+	padding: 0 6rem 0 .75rem;
 	text-decoration: none;
 	font-size: 1rem;
 	font-weight: 600;
 	border: none;
+	box-sizing: border-box;
 }
 
 .logo a:hover {

@@ -2,6 +2,7 @@
 	min-height: 100%;
 	max-width: 1500px;
 	margin: 0 auto;
+	padding: 1rem 0 2rem;
 }
 
 .box .content {
@@ -65,7 +66,7 @@
 
 .panel {
 	min-height: calc(var(--line-height) * 35);
-	overflow: hidden;
+	overflow: visible;
 }
 
 .project-title {
@@ -77,7 +78,7 @@
 .project-title h2 {
 	font-size: 1.2rem;
 	margin: 0;
-	font-weight: 400;
+	font-weight: 600;
 	margin-left: 1rem;
 	text-overflow: ellipsis;
 	white-space: nowrap;
@@ -122,13 +123,23 @@
 }
 
 .menu a {
+	display: inline-flex;
+	align-items: center;
 	color: var(--primary-color);
 	margin-left: 1rem;
+	border: 1px solid var(--border);
+	border-radius: 999px;
+	min-height: 2.75rem;
+	padding: 0 1rem;
+	background-color: var(--card);
+	box-shadow: var(--shadow-sm);
+	box-sizing: border-box;
 }
 
 .col-actions a.project-crawl {
 	padding: calc(calc(var(--line-height) * 2) - 1px) 1.5rem calc(var(--line-height) * 2) 1.5rem;
-	background-color: var(--secondary-color);
+	background-color: var(--primary);
+	color: var(--primary-foreground);
 	border-bottom: none;
 	flex: 1;
 }
@@ -141,9 +152,20 @@
 
 .main-action {
 	background-color: var(--main-section-color);
+	color: var(--primary-foreground);
 	height: 100%;
 	box-sizing: border-box;
 	text-align: center;
+	border-radius: 0;
+}
+
+.main-action a {
+	color: var(--primary-foreground);
+}
+
+.main-action svg {
+	fill: currentColor;
+	stroke: currentColor;
 }
 
 .external_link {
@@ -189,10 +211,11 @@
 
 span.alert {
 	background-color: var(--alert-color);
-	color: var(--secondary-color);
-	padding: .2rem .5rem;
-	font-weight: 300;
+	color: var(--destructive-foreground);
+	padding: .2rem .6rem;
+	font-weight: 400;
 	font-size: .8rem;
+	border-radius: 999px;
 }
 
 p.error {
@@ -205,11 +228,11 @@ p.error {
 }
 
 .links-box {
-	border-bottom: 1px dotted var(--primary-color);
+	border-bottom: 1px solid var(--border);
 }
 
 .status-by-depth-box {
-	border-bottom: 1px solid var(--primary-color);
+	border-bottom: 1px solid var(--border);
 }
 
 h2.title {
@@ -231,11 +254,11 @@ h2.title {
 	}
 
 	.status-column {
-		border-top: 1px dotted var(--primary-color);
+		border-top: 1px solid var(--border);
 	}
 	
 	.main-action {
-		border-top: 1px dotted var(--primary-color);
+		border-top: 1px solid var(--border);
 		padding: var(--line-height) 1rem;
 		box-sizing: border-box;
 		text-align: left;
@@ -248,7 +271,7 @@ h2.title {
 
 	.menu a {
 		display: block;
-		border-bottom: none;
+		border-bottom: 1px solid var(--border);
 		margin: var(--line-height) 0 0 0;
 	}
 

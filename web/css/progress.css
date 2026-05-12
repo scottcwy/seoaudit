@@ -12,13 +12,14 @@
 
 .progress-counter {
 	background: var(--crawler-section-color);
-	color: var(--secondary-color);
+	color: var(--accent-foreground);
 }
 
 .progress {
 	height: 100%;
 	width: 0;
 	background: var(--crawler-section-color);
+	border-radius: var(--radius);
 }
 
 a.progress-stop {

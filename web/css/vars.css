@@ -1,63 +1,116 @@
 :root {
-	--main-bg-color: rgb(248, 248, 248);
-	--light-bg-color: rgb(252,252,252);
-	--primary-color: black;
-	--primary-light-color: #777;
-	--secondary-color: white;
-	--highlight-color: #e6f4f7;
-	--alert-color: #E17E56;
-	--dark-opacity-color: rgba(0, 0, 0, .15);
-	--main-section-color: rgb(0, 146, 184);
-	--secondary-section-color: #2C7D91;
-	--tertiary-section-color: #FD7B6A;
-	--crawler-section-color: #648560;
-	--crawler-section-secondary-color: #f1f4f0;
-	--row-issue-color: #ffe9e5;
+	--background: oklch(0.9789 0.0082 121.6272);
+	--foreground: oklch(0 0 0);
+	--card: oklch(1 0 0);
+	--card-foreground: oklch(0 0 0);
+	--primary: oklch(0.5106 0.2301 276.9656);
+	--primary-foreground: oklch(1 0 0);
+	--secondary: oklch(0.7038 0.123 182.5025);
+	--secondary-foreground: oklch(1 0 0);
+	--muted: oklch(0.9551 0 0);
+	--muted-foreground: oklch(0.3211 0 0);
+	--accent: oklch(0.7686 0.1647 70.0804);
+	--accent-foreground: oklch(0 0 0);
+	--surface-green: oklch(0.968 0.018 150);
+	--destructive: oklch(0.6368 0.2078 25.3313);
+	--destructive-foreground: oklch(1 0 0);
+	--border: oklch(0 0 0);
+	--input: oklch(0.5555 0 0);
+	--ring: oklch(0.7853 0.1041 274.7134);
+	--chart-1: oklch(0.5106 0.2301 276.9656);
+	--chart-2: oklch(0.7038 0.123 182.5025);
+	--chart-3: oklch(0.7686 0.1647 70.0804);
+	--chart-4: oklch(0.6559 0.2118 354.3084);
+	--chart-5: oklch(0.7227 0.192 149.5793);
+	--radius: 1rem;
+	--shadow-sm: 0 0 0 0 hsl(0 0% 10.1961% / 0.05), 0 1px 2px -1px hsl(0 0% 10.1961% / 0.05);
+	--shadow: 0 0 0 0 hsl(0 0% 10.1961% / 0.05), 0 1px 2px -1px hsl(0 0% 10.1961% / 0.05);
+	--shadow-md: 0 0 0 0 hsl(0 0% 10.1961% / 0.05), 0 2px 4px -1px hsl(0 0% 10.1961% / 0.05);
+	--shadow-lg: 0 0 0 0 hsl(0 0% 10.1961% / 0.05), 0 4px 6px -1px hsl(0 0% 10.1961% / 0.05);
 
-	--issues-critical-highlight: #E17E56;
-	--issues-alert-highlight: #f3d660;
-	--issues-warning-highlight: #509198;
-	--issues-passed-highlight: #648560;
+	--main-bg-color: var(--background);
+	--light-bg-color: var(--card);
+	--primary-color: var(--foreground);
+	--primary-light-color: var(--muted-foreground);
+	--secondary-color: var(--card);
+	--highlight-color: var(--secondary);
+	--alert-color: var(--destructive);
+	--dark-opacity-color: color-mix(in oklch, var(--foreground) 15%, transparent);
+	--main-section-color: var(--primary);
+	--secondary-section-color: var(--secondary);
+	--tertiary-section-color: var(--secondary);
+	--crawler-section-color: var(--chart-5);
+	--crawler-section-secondary-color: color-mix(in oklch, var(--secondary) 17%, var(--background));
+	--row-issue-color: color-mix(in oklch, var(--secondary) 14%, var(--card));
 
-	--issues-critical: #ffe9e5;
-	--issues-alert: #fefcf2;
-	--issues-warning: #f0f6f7;
-	--issues-passed: #f0f4f0;
+	--issues-critical-highlight: var(--destructive);
+	--issues-alert-highlight: var(--accent);
+	--issues-warning-highlight: var(--secondary);
+	--issues-passed-highlight: var(--chart-5);
 
-	--main-fontfamily: 'Fira Code', monospace, monospace;
-	--secondary-fontfamily: "Raleway", Helvetica, Arial, sans-serif;
+	--issues-critical: color-mix(in oklch, var(--destructive) 13%, var(--card));
+	--issues-alert: color-mix(in oklch, var(--accent) 20%, var(--card));
+	--issues-warning: color-mix(in oklch, var(--secondary) 16%, var(--card));
+	--issues-passed: color-mix(in oklch, var(--chart-5) 16%, var(--card));
+
+	--main-fontfamily: 'Fira Code', 'Space Mono', monospace;
+	--secondary-fontfamily: "Raleway", "DM Sans", Helvetica, Arial, sans-serif;
 	
 	--line-height: 1.625rem;
 }
 
 .dark {
-	--main-bg-color: #373D39;
-	--light-bg-color: #2b302c;
-	--primary-color: #FBF9E6;
-	--primary-light-color: rgba(251, 249, 230, .35);
-	--secondary-color: #2b302c;
-	--highlight-color: #BF7F67;
-	--alert-color: #E17E56;
-	--dark-opacity-color: rgba(251, 249, 230,.35);
-	--main-section-color: #9B7F82;
-	--secondary-section-color: #D3A962;
-	--tertiary-section-color: #FD7B6A;
-	--crawler-section-color: #FBF9E6;
-	--crawler-section-secondary-color: #373D39;
-	--row-issue-color: #29373C;
+	--background: oklch(0 0 0);
+	--foreground: oklch(1 0 0);
+	--card: oklch(0.2455 0.0217 257.2823);
+	--card-foreground: oklch(1 0 0);
+	--primary: oklch(0.6801 0.1583 276.9349);
+	--primary-foreground: oklch(0 0 0);
+	--secondary: oklch(0.7845 0.1325 181.912);
+	--secondary-foreground: oklch(0 0 0);
+	--muted: oklch(0.3211 0 0);
+	--muted-foreground: oklch(0.8452 0 0);
+	--accent: oklch(0.879 0.1534 91.6054);
+	--accent-foreground: oklch(0 0 0);
+	--surface-green: oklch(0.31 0.035 150);
+	--destructive: oklch(0.7106 0.1661 22.2162);
+	--destructive-foreground: oklch(0 0 0);
+	--border: oklch(0.4459 0 0);
+	--input: oklch(1 0 0);
+	--ring: oklch(0.6801 0.1583 276.9349);
+	--chart-1: oklch(0.6801 0.1583 276.9349);
+	--chart-2: oklch(0.7845 0.1325 181.912);
+	--chart-3: oklch(0.879 0.1534 91.6054);
+	--chart-4: oklch(0.7253 0.1752 349.7607);
+	--chart-5: oklch(0.8003 0.1821 151.711);
 
-	--issues-critical-highlight: #E17E56;
-	--issues-alert-highlight: #f3d660;
-	--issues-warning-highlight: #509198;
-	--issues-passed-highlight: #648560;
+	--main-bg-color: var(--background);
+	--light-bg-color: var(--card);
+	--primary-color: var(--foreground);
+	--primary-light-color: var(--muted-foreground);
+	--secondary-color: var(--card);
+	--highlight-color: var(--secondary);
+	--alert-color: var(--destructive);
+	--dark-opacity-color: color-mix(in oklch, var(--foreground) 24%, transparent);
+	--main-section-color: var(--primary);
+	--secondary-section-color: var(--secondary);
+	--tertiary-section-color: var(--secondary);
+	--crawler-section-color: var(--chart-5);
+	--crawler-section-secondary-color: color-mix(in oklch, var(--secondary) 13%, var(--background));
+	--row-issue-color: color-mix(in oklch, var(--secondary) 16%, var(--card));
 
-	--issues-critical: #373D39;
-	--issues-alert: #373D39;
-	--issues-warning: #373D39;
-	--issues-passed: #373D39;
+	--issues-critical-highlight: var(--destructive);
+	--issues-alert-highlight: var(--accent);
+	--issues-warning-highlight: var(--secondary);
+	--issues-passed-highlight: var(--chart-5);
 
-	--main-fontfamily: 'Fira Code', monospace, monospace;
-	--secondary-fontfamily: "Raleway", Helvetica, Arial, sans-serif;
+	--issues-critical: color-mix(in oklch, var(--destructive) 15%, var(--card));
+	--issues-alert: color-mix(in oklch, var(--accent) 13%, var(--card));
+	--issues-warning: color-mix(in oklch, var(--secondary) 12%, var(--card));
+	--issues-passed: color-mix(in oklch, var(--chart-5) 12%, var(--card));
+
+	--main-fontfamily: 'Fira Code', 'Space Mono', monospace;
+	--secondary-fontfamily: "Raleway", "DM Sans", Helvetica, Arial, sans-serif;
 	
 	--line-height: 1.625rem;
 }
