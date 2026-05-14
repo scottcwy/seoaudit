@@ -43,6 +43,8 @@ watch:
 		--public-path=/resources \
 		--loader:.woff=file \
 		--loader:.woff2=file \
+		--loader:.ttf=file \
+		--loader:.otf=file \
 		--loader:.png=file \
 		--watch
 .PHONY: watch
@@ -56,5 +58,7 @@ front:
 		--public-path=/resources \
 		--loader:.woff=file \
 		--loader:.woff2=file \
+		--loader:.ttf=file \
+		--loader:.otf=file \
 		--loader:.png=file
 .PHONY: front

@@ -1,20 +1,71 @@
 @font-face {
-	font-family: 'Fira Code';
+	font-family: 'Nexa';
 	font-style: normal;
 	font-weight: 300;
-	src: url('../fonts/FiraCode-Light.woff2') format('woff2');
+	font-display: swap;
+	src: url('../fonts/Nexa-Light.otf') format('opentype');
 }
 
 @font-face {
-	font-family: 'Fira Code';
+	font-family: 'Nexa';
 	font-style: normal;
 	font-weight: 400;
-	src: url('../fonts/FiraCode-Regular.woff2') format('woff2');
+	font-display: swap;
+	src: url('../fonts/Nexa-Book.otf') format('opentype');
 }
 
 @font-face {
-	font-family: 'Raleway';
-	font-style: bold;
+	font-family: 'Nexa';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('../fonts/Nexa-Regular.otf') format('opentype');
+}
+
+@font-face {
+	font-family: 'Nexa';
+	font-style: normal;
+	font-weight: 600 700;
+	font-display: swap;
+	src: url('../fonts/Nexa-Bold.otf') format('opentype');
+}
+
+@font-face {
+	font-family: 'Nexa';
+	font-style: normal;
+	font-weight: 800;
+	font-display: swap;
+	src: url('../fonts/Nexa-XBold.otf') format('opentype');
+}
+
+@font-face {
+	font-family: 'Morisawa UD Shin Go SC';
+	font-style: normal;
+	font-weight: 300 400;
+	font-display: swap;
+	src: url('../fonts/MorisawaUDShinGoSCGb4-R.otf') format('opentype');
+}
+
+@font-face {
+	font-family: 'Morisawa UD Shin Go SC';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('../fonts/MorisawaUDShinGoSCGb4-M.otf') format('opentype');
+}
+
+@font-face {
+	font-family: 'Morisawa UD Shin Go SC';
+	font-style: normal;
 	font-weight: 600;
-	src: url('../fonts/raleway-extrabold.woff') format('woff');
+	font-display: swap;
+	src: url('../fonts/MorisawaUDShinGoSCGb4-DB.otf') format('opentype');
+}
+
+@font-face {
+	font-family: 'Morisawa UD Shin Go SC';
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url('../fonts/MorisawaUDShinGoSCGb4-B.otf') format('opentype');
 }

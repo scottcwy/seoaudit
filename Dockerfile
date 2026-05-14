@@ -25,7 +25,9 @@ RUN --mount=type=cache,target=/root/.npm \
 	--outdir=./app/web/static \
 	--public-path=/resources \
 	--loader:.woff=file \
-	--loader:.woff2=file
+	--loader:.woff2=file \
+	--loader:.ttf=file \
+	--loader:.otf=file
 
 FROM alpine:latest AS production
 

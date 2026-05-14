@@ -1,7 +1,7 @@
 VIEW_DETAILS: 查看详情
 DOWNLOAD: 下载
-CRAWLED_ON: 已爬行至%1%
-CRAWLED: 已抓取
+CRAWLED_ON: 爬取时间：%1%
+CRAWLED: 已爬取
 PREV: ← 上一页
 NEXT: 下一页 →
 EMAIL_LABEL: 电子邮件：
@@ -13,7 +13,7 @@ SIGN_IN: 登录您的帐户
 SIGIN_ERROR: 电子邮件地址或密码无效。
 NEW_USER: seoaudit 新手？
 NEW_USER_SIGNUP: 报名
-SIGNIN_MESSAGE: 欢迎回来！登录以访问详细报告并发现提高网站可抓取性和提升排名的机会。
+SIGNIN_MESSAGE: 欢迎回来！登录以访问详细报告，并发现提高网站可爬取性和排名的机会。
 SIGN_UP: 报名
 CREATE_ACCOUNT: 创建您的 seoaudit 帐户
 HAVE_ACCOUNT: 已经有帐户？
@@ -32,11 +32,11 @@ INVALID_LANG_ERROR: 不支持该语言。
 NEW_PASSWORD_IS_INVALID: 新密码无效。
 CURRENT_PASSWORD_INCORRECT: 当前密码不正确。
 DELETE_ACCOUNT: 删除帐户
-DELETE_ACCOUNT_WARNING: 通过删除您的用户帐户，您还将告别所有项目数据和抓取历史记录。
+DELETE_ACCOUNT_WARNING: 删除用户帐户后，所有项目数据和爬取历史也会被删除。
 THIS_IS_PERMANENT: 此操作是永久性的。
 NO_TURNING_BACK: 一旦完成，就没有回头路了。
 ARE_YOU_SURE: 您确定要继续吗？
-PROJECT_CRAWLING: 您的一个或多个项目正在被爬网或删除。
+PROJECT_CRAWLING: 您的一个或多个项目正在爬取或删除。
 WAIT_BEFORE_DELETING: 请等待该过程完成后再删除您的帐户。
 PROJECTS: 项目
 ACCOUNT: 帐户
@@ -47,16 +47,16 @@ ADD_PROJECT: 添加项目
 URL_LABEL: 网址：
 URL_LABEL_MESSAGE: 完整的项目 URL，包括 http:// 或 https://
 URL_NOT_VALID: 该网址无效。
-IGNORE_ROBOTS_CHECKBOX: 忽略robots.txt
+IGNORE_ROBOTS_CHECKBOX: 忽略 robots.txt
 IGNORE_ROBOTS_HELP: 如果选中，爬虫将绕过您在 robots 文件中设置的任何限制。
 FOLLOW_NOFOLLOW_CHECKBOX: 关注 nofollow 内部链接
-FOLLOW_NOFOLLOW_HELP: 如果选中，爬虫将忽略链接和机器人元标记中的 nofollow 属性。
+FOLLOW_NOFOLLOW_HELP: 如果选中，爬虫将忽略链接和 robots 元标记中的 nofollow 属性。
 INCLUDE_NOINDEX_CHECKBOX: 在报告中包含无索引页面
 INCLUDE_NOINDEX_HELP: 如果选中，具有 noindex 属性的页面也将包含在报告中。
-CRAWL_SITEMAP_CHECKBOX: 抓取站点地图
-CRAWL_SITEMAP_HELP: 如果选中，则 sitemap.xml 中的 URL 也将被抓取。
+CRAWL_SITEMAP_CHECKBOX: 爬取站点地图
+CRAWL_SITEMAP_HELP: 如果选中，sitemap.xml 中的 URL 也会被爬取。
 ALLOW_SUBDOMAINS_CHECKBOX: 允许子域
-ALLOW_SUBDOMAINS_HELP: 如果选中，爬网程序还将爬网子域中的 URL。
+ALLOW_SUBDOMAINS_HELP: 如果选中，爬虫也会爬取子域名中的 URL。
 CHECK_EXTERNAL_LINKS_CHECKBOX: 检查外部链接
 CHECK_EXTERNAL_LINKS_HELP: 如果选中，爬虫将寻找损坏的外部链接。
 CREATE_WACZ_CHECKBOX: 创建 WACZ 存档
@@ -73,7 +73,7 @@ DELETE_PROJECT: 删除项目
 DELETE_PROJECT_MESSAGE: 此操作将删除%1%项目及其所有相关数据。
 DELETE_CANT_BE_UNDONE: 删除项目可能需要几分钟的时间并且无法撤消。
 WELCOME: 欢迎来到seoaudit
-WE_LOVE_CRAWLABLE_WEBSITES: 我们❤️可抓取网站
+WE_LOVE_CRAWLABLE_WEBSITES: 我们❤️可爬取的网站
 NO_PROJECTS: 您还没有任何项目。
 ONE_PROJECT: 您目前有一个项目。
 YOU_HAVE_PROJECTS: 您当前有%1%个项目。
@@ -81,36 +81,36 @@ ADD_FIRST_PROJECT: 添加您的第一个项目。
 GAIN_INSIGHTS: 深入了解您的网站。
 DELETING_PROJECT: 正在删除项目。
 DELETING_PLEASE_WAIT: 这可能需要几分钟，请稍候...
-CANT_ACCESS_SITE: seoaudit 机器人无法访问您的网站。请检查 URL 是否正确，且未被 robots 设置或 HTTP 基本认证阻止。
-CRAWL_NOW: 立即爬行
-CRAWLING: 爬行...
-DASHBOARD: 总览面板
-ISSUES_MESSAGE: 在此站点上检测到%1%严重问题和%2%警报。
-CRAWL_HISTORY: 抓取历史记录
+CANT_ACCESS_SITE: seoaudit 爬虫无法访问您的网站。请检查 URL 是否正确，且未被 robots 设置或 HTTP 基本认证阻止。
+CRAWL_NOW: 立即爬取
+CRAWLING: 爬取...
+DASHBOARD: 项目概览
+ISSUES_MESSAGE: 在此站点上检测到 %1% 个严重问题和 %2% 个警报。
+CRAWL_HISTORY: 爬取历史
 ISSUES_HISTORY: 问题历史记录
 ISSUE_TYPES: 问题类型
-CURRENT_CRAWL: 当前抓取
-CRAWL_DURATION: 抓取持续时间为%1%
-FOLLOWING_LINKS: 关注内部 nofollow 链接。
-NOT_FOLLOWING_LINKS: 不关注 nofollow 链接。
+CURRENT_CRAWL: 当前爬取
+CRAWL_DURATION: 爬取持续时间为%1%
+FOLLOWING_LINKS: 跟踪内部 nofollow 链接。
+NOT_FOLLOWING_LINKS: 不跟踪内部 nofollow 链接。
 INCLUDING_NOINDEX: 包括无索引页面。
 NOT_INCLUDING_NOINDEX: 不包括无索引页面。
-CRAWLING_SITEMAP: 抓取站点地图中的 URL
-NOT_CRAWLING_SITEMAP: 不抓取站点地图中的网址
+CRAWLING_SITEMAP: 爬取站点地图中的 URL
+NOT_CRAWLING_SITEMAP: 不爬取站点地图中的 URL
 SITEMAP_BLOCKED: 站点地图被屏蔽。
 SITEMAP_FOUND: 找到站点地图。
 SITEMAP_NOT_FOUND: 找不到站点地图。
 IGNORING_ROBOTS: 忽略 robots.txt 文件。
 RESPECTING_ROBOTS: 尊重 robots.txt 文件。
-ROBOTS_FOUND: 找到 Robots.txt。
-ROBOTS_NOT_FOUND: 未找到 Robots.txt。
+ROBOTS_FOUND: 找到 robots.txt。
+ROBOTS_NOT_FOUND: 未找到 robots.txt。
 LINKS: 链接
 CANONICAL_URLS: 规范 URL
-IMAGES_ALT: 图片替代
+IMAGES_ALT: 图片 Alt 文本
 HTTPS: HTTPS
-MEDIA_TYPE: 媒体类型
+MEDIA_TYPE: MIME 类型
 STATUS_CODE: 状态码
-STATUS_BY_DEPTH: 按深度划分的状态代码
+STATUS_BY_DEPTH: 按深度划分的状态码
 NEXT_ACTIONS: 下一步行动
 EXPLORE_ISSUES: 探索网站问题
 EXPLORE_ISSUES_MESSAGE: 发现影响网站性能的问题。
@@ -119,57 +119,57 @@ PAGE_DETAILS_LINK: 页面详情
 ANALYZE_DATA: 分析原始数据
 ANALYZE_DATA_MESSAGE: 导出您的数据以供进一步分析和报告。
 ANALYZE_DATA_LINK: 数据导出
-URL_CRAWLED: 已爬网 1 个网址。
-URLS_CRAWLED: 已抓取 %1% 个 URL。
-CANONICAL: 典范
+URL_CRAWLED: 已爬取 1 个 URL。
+URLS_CRAWLED: 已爬取 %1% 个 URL。
+CANONICAL: 规范
 NON_CANONICAL: 非规范
 INDEX: 可索引
 NOINDEX: 不可索引
 BLOCKED: 被阻止
-WITH_ALT: 带替代品
-WITHOUT_ALT: 没有替代品
+WITH_ALT: 有 alt 文本
+WITHOUT_ALT: 无 alt 文本
 CRITICAL: 严重
-ALERT: 提示
-WARNING: 警示
+ALERT: 警报
+WARNING: 警告
 ISSUES: 问题
-FOLLOW: 跟踪
-NOFOLLOW: 不跟踪
-INTERNAL: 内部的
-EXTERNAL: 外部的
-TOTAL: 全部的
+FOLLOW: Follow
+NOFOLLOW: Nofollow
+INTERNAL: 内部
+EXTERNAL: 外部
+TOTAL: 总计
 SPONSORED: 赞助
-UGC: 教资会
-SCHEME: 方案
+UGC: UGC
+SCHEME: 协议
 SAVE_AS_IMAGE: 另存为图像
-LIVE_CRAWLING: 直播爬行
-STOP_CRAWLER: 停止爬行器
-STOPPING_CRAWLER: 停止爬行...
-LIVE_CRAWL_JAVASCRIPT_ERROR: 您的浏览器不支持实时抓取。需要 JavaScript 支持。
-LIVE_CRAWL_WEBSOCKET_ERROR: 您的浏览器不支持实时抓取。需要 Websocket 支持。
+LIVE_CRAWLING: 爬取进程
+STOP_CRAWLER: 停止爬虫
+STOPPING_CRAWLER: 停止爬取...
+LIVE_CRAWL_JAVASCRIPT_ERROR: 您的浏览器不支持实时爬取。需要 JavaScript 支持。
+LIVE_CRAWL_WEBSOCKET_ERROR: 您的浏览器不支持实时爬取。需要 WebSocket 支持。
 CONNECTING_TO_SERVER: 正在连接服务器，请稍候...
-CRAWL_COMPLETED: 爬行完成。正在创建报告，请稍候...
+CRAWL_COMPLETED: 爬取完成。正在创建报告，请稍候...
 HTTP_BASIC_AUTH: HTTP 基本身份验证
-HTTP_BASIC_AUTH_MESSAGE: 该项目使用 HTTP 基本身份验证。您必须在爬网开始之前提供凭据。
-HTTP_BASIC_AUTH_PRIVACY: 凭据不会存储在服务器上，每次您想要抓取该项目时都会请求它们。
+HTTP_BASIC_AUTH_MESSAGE: 该项目使用 HTTP 基本身份验证。您必须在爬取开始之前提供凭据。
+HTTP_BASIC_AUTH_PRIVACY: 凭据不会存储在服务器上，每次爬取该项目时都会重新请求。
 HTTP_BASIC_USERNAME_LABEL: 用户名：
 HTTP_BASIC_PASSWORD_LABEL: 密码：
 NO_ISSUES_MESSAGE: seoaudit 未在您的网站上检测到任何问题。
-CRITICAL_MESSAGE: 先解决这些问题。他们可能会损害您的排名。
+CRITICAL_MESSAGE: 请优先修复这些问题。它们可能会损害您的排名。
 ALERTS_MESSAGE: 修复这些问题有助于提高网站的 SEO 性能。
 WARNINGS_MESSAGE: 根据您的目标，这些问题可能并不重要，但它们值得监控。
-PASSED_CHECKS: 通过问题检查
+PASSED_CHECKS: 已通过的检查
 PASSED_CHECKS_MESSAGE: 您的网站已成功通过以下检查。
 SITE_ISSUES: 网站问题
 VIEW_ISSUES: 查看问题
-URL_AFFECTED: 1 个受影响的网址
-URLS_AFFECTED: 受影响的%1%网址
-DOWNLOAD_URLS: 下载网址
-NO_ISSUES: 一切都好
+URL_AFFECTED: 1 个受影响的 URL
+URLS_AFFECTED: "%1% 个受影响的 URL"
+DOWNLOAD_URLS: 下载 URL 列表
+NO_ISSUES: 未发现问题
 DATA_EXPORT: 数据导出
 EXPORT_SITEMAP: 导出站点地图.xml
 EXPORT_SITEMAP_MESSAGE: 下载包含站点中所有规范页面的 sitemap.xml 文件。
 EXPORT_CVS: 导出 CSV
-EXPORT_CVS_MESSAGE: 以 CSV 格式导出所有已爬网 URL，包括所有 MIME 类型以及状态代码和大小等附加信息。
+EXPORT_CVS_MESSAGE: 以 CSV 格式导出所有已爬取的 URL，包括 MIME 类型、状态码、大小等附加信息。
 EXPORT_INTERNAL_LINKS: 导出内部链接
 EXPORT_INTERNAL_LINKS_MESSAGE: 导出网站中的所有内部链接。包括起点、目的地和锚文本。
 EXPORT_EXTERNAL_LINKS: 导出外部链接
@@ -186,22 +186,22 @@ EXPORT_AUDIOS: 导出音频
 EXPORT_AUDIOS_MESSAGE: 导出网站中的所有音频 URL，包括源 URL 和音频 URL。
 EXPORT_VIDEOS: 导出视频
 EXPORT_VIDEOS_MESSAGE: 导出网站中的所有视频 URL，包括源 URL 和视频 URL。
-EXPORT_HREFLANGS: 导出 Hreflang
+EXPORT_HREFLANGS: 导出 hreflang
 EXPORT_HREFLANGS_MESSAGE: 导出网站中的所有 hreflang URL，包括源 URL 和语言以及 hreflang URL 和语言。
 EXPORT_ALL: 导出所有问题
 EXPORT_ALL_MESSAGE: 导出所有问题以及受影响的 URL、问题类型和优先级。
 EXPORT_WACZ: 导出 WACZ 存档
-EXPORT_WACZ_MESSAGE: 将项目的爬网数据导出为 WACZ 文件以供存档或重播。
-DETAILS_TAB: 细节
+EXPORT_WACZ_MESSAGE: 将项目的爬取数据导出为 WACZ 文件，用于存档或重放。
+DETAILS_TAB: 详情
 DETAILS_TAB_INFO: 有关 URL 的一般详细信息。
 INLINKS_TAB: 内链
-INLINKS_TAB_INFO: 内链接是从本网站其他页面到此 URL 的链接。
+INLINKS_TAB_INFO: 入站链接是本网站其他页面指向此 URL 的链接。
 INTERNAL_TAB: 内部链接
 INTERNAL_TAB_INFO: 内部链接是指在此 URL 的 HTML 代码中找到的指向本网站其他页面的链接。
 EXTERNAL_TAB: 外部链接
 EXTERNAL_TAB_INFO: 外部链接是指在此 URL 的 HTML 代码中找到的指向其他网站的链接。
 REDIRECTIONS_TAB: 重定向
-REDIRECTIONS_TAB_INFO: 重定向是指从该网站重定向到该 URL 的 URL。
+REDIRECTIONS_TAB_INFO: 这里展示会重定向到该 URL 的其他 URL。
 IMAGES_TAB: 图片
 IMAGES_TAB_INFO: 在此 URL 的 HTML 代码中找到的图像。请注意，此处不包括使用 CSS 显示的图像。
 AUDIOS_TAB: 音频
@@ -211,31 +211,31 @@ VIDEOS_TAB_INFO: 在此 URL 的 HTML 代码中找到的视频文件。
 IFRAMES_TAB: 内嵌框架
 IFRAMES_TAB_INFO: 在此 URL 的 HTML 代码中找到的 iframe。
 SCRIPTS_TAB: 脚本
-SCRIPTS_TAB_INFO: 在此 URL 的代码中找到的脚本文件。
-STYLES_TAB: 风格
+SCRIPTS_TAB_INFO: 在此 URL 的 HTML 代码中找到的脚本文件。
+STYLES_TAB: 样式
 STYLES_TAB_INFO: 在此 URL 的 HTML 代码中找到的 CSS 文件。
 CONTENT_TYPE: 内容类型
 TITLE: 标题
 DESCRIPTION: 描述
 H1: H1
-H2: 氢2
-URL_BLOCKED: 该网址被 robots.txt 阻止
+H2: H2
+URL_BLOCKED: 该 URL 被 robots.txt 阻止
 URL_NOT_BLOCKED: 该 URL 未被 robots.txt 阻止
-SITEMAP: 网站地图
-URL_IN_SITEMAP: URL位于站点地图中
-URL_NOT_IN_SITEMAP: 该网址不在站点地图中
+SITEMAP: 站点地图
+URL_IN_SITEMAP: URL 位于站点地图中
+URL_NOT_IN_SITEMAP: 该 URL 不在站点地图中
 SIZE: 尺寸
-ROBOTS: 机器人
-REDIRECT_URL: 重定向网址
+ROBOTS: Robots 指令
+REDIRECT_URL: 重定向 URL
 REFRESH: 刷新
 LANGUAGE: 语言
-HREFLANG: 赫夫朗
+HREFLANG: hreflang
 URL: 网址
 WORDS: 字
 DEPTH: 深度
 TTFB: TTFB
-WACZ_ARCHIVE: WACZ 档案
-VIEW_ARCHIVE: 查看存档的回复
+WACZ_ARCHIVE: WACZ 存档
+VIEW_ARCHIVE: 查看存档响应
 OPEN_IN_BROWSER: 在浏览器中打开
 NO_LINKS: 没有到此页面的链接。
 NO_REDIRECTS: 没有重定向到此页面。
@@ -257,12 +257,12 @@ SEARCH_TERM_LABEL: 搜索词：
 OPEN_URL: 打开网址
 NO_URLS_FOUND: 没有找到网址
 SEARCH: 搜索
-DETAILS: 细节
+DETAILS: 详情
 PAGE_DETAILS: 页面详情
-HEADERS: 标头
-HEADERS_MESSAGE: 此块显示爬网程序收到的响应标头。
-BODY: 身体
-BODY_MESSAGE: 此块显示爬虫程序收到的响应正文。
+HEADERS: 响应头
+HEADERS_MESSAGE: 此处显示爬虫收到的响应头。
+BODY: 响应正文
+BODY_MESSAGE: 此处显示爬虫收到的响应正文。
 REPLAY_BANNER: 您正在查看此页面的存档版本
 PROJECTS_VIEW_PAGE_TITLE: 项目
 ADD_PROJECT_PAGE_TITLE: 添加项目
@@ -270,37 +270,37 @@ EDIT_PROJECT_PAGE_TITLE: 编辑项目
 ISSUES_VIEW_PAGE_TITLE: 项目问题
 ISSUES_DETAIL_PAGE_TITLE: 问题详情
 RESOURCES_VIEW_DETAILS_PAGE_TITLE: URL 资源详情
-RESOURCES_VIEW_INLINKS_PAGE_TITLE: 网址内链
-RESOURCES_VIEW_INTERNAL_PAGE_TITLE: 网址内部链接
-RESOURCES_VIEW_EXTERNAL_PAGE_TITLE: 网址外部链接
+RESOURCES_VIEW_INLINKS_PAGE_TITLE: URL 入链
+RESOURCES_VIEW_INTERNAL_PAGE_TITLE: URL 内部链接
+RESOURCES_VIEW_EXTERNAL_PAGE_TITLE: URL 外部链接
 RESOURCES_VIEW_REDIRECTIONS_PAGE_TITLE: URL 重定向
-RESOURCES_VIEW_IMAGES_PAGE_TITLE: 网址图片
-RESOURCES_VIEW_SCRIPTS_PAGE_TITLE: 网址脚本
-RESOURCES_VIEW_STYLES_PAGE_TITLE: 网址样式
+RESOURCES_VIEW_IMAGES_PAGE_TITLE: URL 图片
+RESOURCES_VIEW_SCRIPTS_PAGE_TITLE: URL 脚本
+RESOURCES_VIEW_STYLES_PAGE_TITLE: URL 样式
 RESOURCES_VIEW_IFRAMES_PAGE_TITLE: URL iframe
-RESOURCES_VIEW_AUDIOS_PAGE_TITLE: 网址音频
-RESOURCES_VIEW_VIDEOS_PAGE_TITLE: 网址视频
+RESOURCES_VIEW_AUDIOS_PAGE_TITLE: URL 音频
+RESOURCES_VIEW_VIDEOS_PAGE_TITLE: URL 视频
 SIGNUP_VIEW_PAGE_TITLE: 报名
 SIGNIN_VIEW_PAGE_TITLE: 登入
 ACCOUNT_VIEW_PAGE_TITLE: 编辑帐户
-PROJECT_DASHBOARD_PAGE_TITLE: 项目仪表板
-CRAWL_LIVE_PAGE_TITLE: 爬行项目
-EXPORT_VIEW_PAGE_TITLE: 出口
+PROJECT_DASHBOARD_PAGE_TITLE: 项目概览
+CRAWL_LIVE_PAGE_TITLE: 爬取项目
+EXPORT_VIEW_PAGE_TITLE: 导出
 CRAWL_AUTH_VIEW_PAGE_TITLE: 项目 HTTP 基本身份验证
 EXPLORER_PAGE_TITLE: 网址浏览器
 DELETE_ACCOUNT_VIEW_PAGE_TITLE: 删除帐户
 ARCHIVE_VIEW_PAGE_TITLE: 存档源代码
 SUPPORT_SEOAUDIT_VIEW_PAGE_TITLE: seoaudit 项目
-ERROR_50x: 返回状态代码 50x 的 URL
-ERROR_50x_DESC: 此类错误通常是由于服务器错误或配置错误而发生的，受影响的页面无法正确加载并显示错误页面，从而吓坏您的用户并惹恼搜索引擎。
-ERROR_40x: 返回状态代码 40x 的 URL
-ERROR_40x_DESC: 此页面丢失，您的用户和搜索引擎都会丢失。它可能会向搜索引擎发出信号，表明您的网站维护得不好。随着时间的推移，过多的损坏链接会影响抓取效率并削弱网站的权威。
-ERROR_30x: 返回状态代码 30 倍的 URL
-ERROR_30x_DESC: 导致重定向的 URL 将用户和搜索引擎发送到不同的页面。重定向会减慢页面加载速度、迷惑用户并浪费搜索引擎的抓取预算。
+ERROR_50x: 返回 50x 状态码的 URL
+ERROR_50x_DESC: 这类问题通常由服务器或配置错误引起。受影响页面无法正常加载，既影响用户体验，也会妨碍搜索引擎爬取。
+ERROR_40x: 返回 40x 状态码的 URL
+ERROR_40x_DESC: 这些页面无法访问，既影响用户体验，也会向搜索引擎传递站点维护不佳的信号。长期存在过多失效链接会影响爬取效率并削弱站点权威。
+ERROR_30x: 返回 30x 状态码的 URL
+ERROR_30x_DESC: 这些 URL 会发生重定向，将用户和搜索引擎带到其他页面。重定向可能减慢加载速度、造成理解成本，并浪费搜索引擎的爬取预算。
 ERROR_REDIRECT_CHAIN: 导致重定向链的 URL
-ERROR_REDIRECT_CHAIN_DESC: 重定向链是重定向到其他 URL 的 URL，这些 URL 也重定向到其他地方，从而创建重定向链。重定向链会让用户感到沮丧，并使搜索引擎更难有效地抓取和索引您的内容。
+ERROR_REDIRECT_CHAIN_DESC: 重定向链是指 URL 重定向到另一个 URL，而后者又继续重定向。重定向链会影响用户体验，并让搜索引擎更难高效爬取和索引您的内容。
 ERROR_REDIRECT_LOOP: 导致重定向循环的 URL
-ERROR_REDIRECT_LOOP_DESC: 重定向循环是几个相互重定向的 URL，创建永无休止的重定向循环。重定向循环会阻止用户和搜索引擎到达目的地。它会导致糟糕的用户体验、损坏的导航，并阻止搜索引擎正确抓取您的网站并为其建立索引。
+ERROR_REDIRECT_LOOP_DESC: 重定向循环是多个 URL 相互重定向，形成无法结束的跳转链。它会阻止用户和搜索引擎到达目标页面，破坏导航体验，并妨碍搜索引擎正确爬取和索引网站。
 ERROR_DUPLICATED_TITLE: 标题重复的页面
 ERROR_DUPLICATED_TITLE_DESC: 标题标签被认为是页面搜索引擎优化最重要的元素之一。如果多个页面具有相同的标题，它们将竞争给定的搜索查询，从而迷惑搜索引擎。
 ERROR_LONG_TITLE: 标题较长的页面
@@ -327,101 +327,101 @@ ERROR_NO_LANG: 页面缺少语言属性
 ERROR_NO_LANG_DESC: 语言属性对于屏幕阅读器特别有用，建议使用它。一些搜索引擎使用它根据用户的语言向用户显示适当的页面，但它不会影响您的搜索引擎排名。
 ERROR_HTTP_LINKS: 带有 HTTP URL 链接的 HTTPS URL
 ERROR_HTTP_LINKS_DESC: 从安全 HTTPS 页面到不安全 HTTP 页面的链接。拥有完全安全的网站比没有 HTTPS 的网站排名更高，这也会让您的用户更满意。
-ERROR_HREFLANG_RETURN: 缺少 hreflang 的页面
+ERROR_HREFLANG_RETURN: 缺少 hreflang 回链的页面
 ERROR_HREFLANG_RETURN_DESC: 当使用 hreflang 引用页面时，该页面也必须使用 hreflang 标记进行引用。如果没有这种双向引用，搜索引擎可能会忽略 hreflang 注释，从而导致搜索结果中显示不正确的语言版本。
 ERROR_TOO_MANY_LINKS: 链接过多的页面
-ERROR_TOO_MANY_LINKS_DESC: SEO 链接汁在页面中的所有链接之间分配，页面中的链接越多，传递给它们的汁量就越少。确保所有链接都是相关的，删除不相关的链接或使用 nofollow 属性。
+ERROR_TOO_MANY_LINKS_DESC: 页面权重会在页面中的链接之间分配，链接越多，单个链接可传递的权重越少。请确认所有链接都相关，移除无关链接或使用 nofollow 属性。
 ERROR_INTERNAL_NOFOLLOW: 内部 nofollow 链接
 ERROR_INTERNAL_NOFOLLOW_DESC: 一般来说，内部链接不应使用 nofollow 属性，除非它们链接到您不希望搜索引擎索引的页面。检查内部链接并确保重要页面的链接没有 nofollow 属性。
-ERROR_EXTERNAL_WITHOUT_NOFOLLOW: 带有外部跟随链接的页面
-ERROR_EXTERNAL_WITHOUT_NOFOLLOW_DESC: 跟随链接将把 SEO 权限传递给外部网站。您可能需要密切关注它，以避免评论和用户生成的内容中出现垃圾链接。
-ERROR_CANONICALIZED_NON_CANONICAL: 规范化为非规范化
-ERROR_CANONICALIZED_NON_CANONICAL_DESC: 页面规范化为非规范 URL。规范化页面应指向规范页面，替换此页面中的规范链接 URL，以便它们指向规范页面。
+ERROR_EXTERNAL_WITHOUT_NOFOLLOW: 含外部 Follow 链接的页面
+ERROR_EXTERNAL_WITHOUT_NOFOLLOW_DESC: 这类链接会向外部站点传递部分页面权重。请重点检查评论区或用户生成内容中的外部链接，避免无意传递权重。
+ERROR_CANONICALIZED_NON_CANONICAL: Canonical 指向非规范页面
+ERROR_CANONICALIZED_NON_CANONICAL_DESC: 当前页面的 canonical 指向了非规范 URL。Canonical 应指向规范页面，请将该 URL 替换为正确的规范页面。
 ERROR_NOT_VALID_HEADINGS: 没有有效标题顺序的页面
 ERROR_NOT_VALID_HEADINGS_DESC: 此页面中的标题标签未遵循正确的顺序。标题应以 H1 开头，并遵循清晰的层次结构（H2、H3 等）。正确的结构有助于搜索引擎理解您的内容并提高屏幕阅读器的可访问性。
-ERROR_HREFLANG_TO_NON_CANONICAL: Hreflang 到非规范页面
-ERROR_HREFLANG_TO_NON_CANONICAL_DESC: Hreflang 标签告诉搜索引擎在哪里可以找到特定语言的内容，将 hreflang 标签链接到非规范页面会让搜索引擎感到困惑。
+ERROR_HREFLANG_TO_NON_CANONICAL: hreflang 指向非规范页面
+ERROR_HREFLANG_TO_NON_CANONICAL_DESC: hreflang 标签用于告诉搜索引擎不同语言版本的位置。若 hreflang 指向非规范页面，可能会让搜索引擎混淆。
 ERROR_NOFOLLOW_INDEXABLE: 指向可索引页面的内部 nofollow 链接
-ERROR_NOFOLLOW_INDEXABLE_DESC: 使用 nofollow 属性的内部链接告诉搜索引擎不要抓取该链接。为了使其正常工作，目标 URL 应使用 noindex 标签，否则搜索引擎仍然可以索引链接的 URL。
+ERROR_NOFOLLOW_INDEXABLE_DESC: 使用 nofollow 属性的内部链接会告诉搜索引擎不要跟踪该链接。若目标页面不应被索引，应同时使用 noindex，否则搜索引擎仍可能索引该 URL。
 ERROR_NO_INDEXABLE: 不可索引的页面
 ERROR_NO_INDEXABLE_DESC: 使用 noindex 属性的页面不会被搜索引擎索引，这通常被添加到我们不希望出现在搜索结果中的非重要页面。可能值得检查它们以确保重要页面没有使用此属性。
-ERROR_HREFLANG_NO_INDEXABLE: Hreflang 到不可索引页面
-ERROR_HREFLANG_NO_INDEXABLE_DESC: Hreflangs 应该链接到可索引页面，使用 noindex 属性将它们链接到页面会迷惑搜索引擎。
-ERROR_BLOCKED: 被 robots.txt 阻止的网址
-ERROR_BLOCKED_DESC: 被robots.txt屏蔽的页面将不会被搜索引擎抓取。请密切关注此列表，以确保重要页面没有被阻止。
+ERROR_HREFLANG_NO_INDEXABLE: hreflang 指向不可索引页面
+ERROR_HREFLANG_NO_INDEXABLE_DESC: hreflang 应指向可索引页面。若指向带有 noindex 属性的页面，可能会让搜索引擎混淆。
+ERROR_BLOCKED: 被 robots.txt 阻止的 URL
+ERROR_BLOCKED_DESC: 被 robots.txt 阻止的页面将不会被搜索引擎爬取。请重点检查此列表，确保重要页面没有被阻止。
 ERROR_ORPHAN: 孤立页面
-ERROR_ORPHAN_DESC: 未链接到网站中任何位置的页面，这意味着没有访问者可以访问该页面，并可能导致抓取浪费。
+ERROR_ORPHAN_DESC: 这些页面没有被站内任何页面链接到，访问者很难发现它们，也可能浪费搜索引擎的爬取预算。
 NO_INDEX_IN_SITEMAP: 站点地图中包含不可索引的页面
-NO_INDEX_IN_SITEMAP_DESC: 不可索引的页面不应包含在站点地图中，因为这会向搜索引擎发送混合信号。它们还会减慢抓取过程并导致索引不正确。
-BLOCKED_IN_SITEMAP: 站点地图中包含的被阻止的页面
-BLOCKED_IN_SITEMAP_DESC: 被 robots.txt 文件阻止的页面不应包含在站点地图中，因为这会向搜索引擎发送混合信号。它们还会减慢抓取过程并导致索引不正确。
+NO_INDEX_IN_SITEMAP_DESC: 不可索引的页面不应包含在站点地图中，因为这会向搜索引擎发送冲突信号。它们还会降低爬取效率，并可能导致索引不准确。
+BLOCKED_IN_SITEMAP: 站点地图中包含被阻止的页面
+BLOCKED_IN_SITEMAP_DESC: 被 robots.txt 阻止的页面不应包含在站点地图中，因为这会向搜索引擎发送冲突信号。它们还会降低爬取效率，并可能导致索引不准确。
 NON_CANONICAL_IN_SITEMAP: 站点地图中包含非规范页面
 NON_CANONICAL_IN_SITEMAP_DESC: 非规范页面不应包含在站点地图中，因为它们可能会误导搜索引擎，浪费时间和资源，并导致索引不正确。
-INCOMING_FOLLOW_NOFOLLOW: 带有传入 follow 和 nofollow 链接的页面
-INCOMING_FOLLOW_NOFOLLOW_DESC: 拥有带有内部传入 follow 和 nofollow 链接的页面可能会削弱权威性和相关性信号，使搜索引擎感到困惑，并使其不太可能在搜索引擎结果中排名靠前。
-INVALID_LANG: 具有无效 lang 属性的页面
-INVALID_LANG_DESC: 具有无效 lang 属性的页面可能会给搜索引擎和用户带来问题。搜索引擎可能难以识别内容的语言，而用户可能难以理解内容或使用辅助技术。
-HTTP_SCHEME: 使用 HTTP 方案的页面
+INCOMING_FOLLOW_NOFOLLOW: 同时存在传入 Follow 与 Nofollow 链接的页面
+INCOMING_FOLLOW_NOFOLLOW_DESC: 同时拥有内部传入 Follow 和 Nofollow 链接的页面，可能会削弱权威性和相关性信号，让搜索引擎难以判断该页面的重要性。
+INVALID_LANG: lang 属性无效的页面
+INVALID_LANG_DESC: lang 属性无效可能影响搜索引擎识别内容语言，也会影响依赖辅助技术的用户理解页面内容。
+HTTP_SCHEME: 使用 HTTP 协议的页面
 HTTP_SCHEME_DESC: 使用 HTTP 而不是 HTTPS 的页面。使用 HTTPS 很重要，因为它可以提供更安全、更值得信赖的网站，从而提高用户参与度和搜索引擎排名。
-DEAD_END: 死胡同页面
-DEAD_END_DESC: 死胡同页面是指没有任何链接指向其他页面的网页。这意味着用户和搜索引擎无法导航到当前页面之外，从而难以探索网站并影响用户体验和网站抓取能力。
-ERROR_CANONICALIZED_NON_INDEXABLE: 规范化为不可索引
-ERROR_CANONICALIZED_NON_INDEXABLE_DESC: 页面规范化为其他不可索引的页面。这本质上告诉搜索引擎不可索引的页面是内容的首选版本，这可能会导致混乱并使内容不太可能被用户发现。
-ERROR_HREFLANG_REDIRECT: Hreflang 重定向
-ERROR_HREFLANG_REDIRECT_DESC: 具有 hreflang 链接的页面使用 30x 范围内的状态代码进行重定向。这可能会给搜索引擎造成混乱，因为搜索引擎可能难以理解原始页面和重定向页面之间的关系。
-ERROR_CANONICAL_REDIRECT: 规范化重定向
-ERROR_CANONICAL_REDIRECT_DESC: 页面被规范化为重定向 URL，而不是指向页面的实际首选版本。这可能会让试图浏览和理解您网站的搜索引擎感到困惑。
-ERROR_HREFLANG_ERROR: Hreflang 出错
-ERROR_HREFLANG_ERROR_DESC: 具有指向 URL 的 hreflang 标记的页面会抛出状态代码在 40x 或 50x 范围内的错误。这使得搜索引擎无法正确索引您页面的不同版本，这可能会影响您在搜索引擎中的排名。
-ERROR_CANONICAL_ERROR: 规范化错误
-ERROR_CANONICAL_ERROR_DESC: 规范化为引发错误且状态代码在 40x 或 50x 范围内的 URL 的页面。这可能会使搜索引擎感到困惑，无法抓取您首选的页面版本。
-ERROR_MULTIPLE_CANONICAL_TAGS: 多个规范标签
-ERROR_MULTIPLE_CANONICAL_TAGS_DESC: 标题部分包含多个规范标签的页面。拥有多个规范会使搜索引擎对页面的首选版本感到困惑，从而导致潜在的索引和排名问题。
-ERROR_RELATIVE_CANONICAL_URL: 具有相对 URL 的规范
-ERROR_RELATIVE_CANONICAL_URL_DESC: 在规范标记中使用相对 URL 的页面。尽管某些搜索引擎支持相对路径，但从长远来看，它们可能会导致问题，例如页面索引和排名不正确。考虑使用绝对 URL 以获得更好的实践。
+DEAD_END: 无出口链接的页面
+DEAD_END_DESC: 无出口链接页面是指没有链接指向其他页面的网页。用户和搜索引擎无法从该页面继续浏览站点，可能影响用户体验和站点可爬取性。
+ERROR_CANONICALIZED_NON_INDEXABLE: Canonical 指向不可索引页面
+ERROR_CANONICALIZED_NON_INDEXABLE_DESC: 当前页面的 canonical 指向了不可索引页面。这相当于告诉搜索引擎不可索引页面才是首选版本，可能导致内容难以被发现。
+ERROR_HREFLANG_REDIRECT: hreflang 指向重定向 URL
+ERROR_HREFLANG_REDIRECT_DESC: hreflang 指向的页面返回 30x 状态码并发生重定向。这可能让搜索引擎难以理解原始页面和目标页面之间的关系。
+ERROR_CANONICAL_REDIRECT: Canonical 指向重定向 URL
+ERROR_CANONICAL_REDIRECT_DESC: 页面的 canonical 指向了重定向 URL，而不是实际的首选版本。这可能会让搜索引擎难以理解页面关系。
+ERROR_HREFLANG_ERROR: hreflang 指向错误页面
+ERROR_HREFLANG_ERROR_DESC: hreflang 指向的 URL 返回 40x 或 50x 状态码。这会妨碍搜索引擎正确索引页面的不同语言版本，并可能影响排名。
+ERROR_CANONICAL_ERROR: Canonical 指向错误页面
+ERROR_CANONICAL_ERROR_DESC: 页面的 canonical 指向了返回 40x 或 50x 状态码的 URL。这可能会让搜索引擎无法爬取您首选的页面版本。
+ERROR_MULTIPLE_CANONICAL_TAGS: 多个 canonical 标签
+ERROR_MULTIPLE_CANONICAL_TAGS_DESC: HTML head 部分包含多个 canonical 标签。多个 canonical 会让搜索引擎难以判断页面的首选版本，可能影响索引和排名。
+ERROR_RELATIVE_CANONICAL_URL: Canonical 使用相对 URL 的页面
+ERROR_RELATIVE_CANONICAL_URL_DESC: 页面在 canonical 标签中使用了相对 URL。虽然部分搜索引擎支持相对路径，但长期来看可能导致索引和排名问题，建议使用绝对 URL。
 ERROR_HREFLANG_XDEFAULT: 缺少默认语言标签
 ERROR_HREFLANG_XDEFAULT_DESC: 页面缺少“x-default”hreflang 值。指示页面的默认语言或区域，确保为不匹配任何特定 hreflang 标记值的用户建立正确的索引。
 ERROR_HREFLANG_SELF_REFERENCE: 缺少 hreflang 自引用
 ERROR_HREFLANG_SELF_REFERENCE_DESC: 在 hreflang 标签中包含自引用对于指定当前页面的语言或区域至关重要，可以防止搜索引擎出现潜在的混淆。
 ERROR_HREFLANG_MISMATCHING_LANG: 语言不匹配
 ERROR_HREFLANG_MISMATCHING_LANG_DESC: 在 HTML lang 属性和 hreflang 自引用值中使用不同的语言代码可能会混淆搜索引擎，并通过误解页面的语言或区域对 SEO 产生负面影响。
-ERROR_HREFLANG_RELATIVE_URL: 具有相对 URL 的 Hreflang 值
-ERROR_HREFLANG_RELATIVE_URL_DESC: 在 hreflang 值中使用相对 URL 的页面。 hreflang 标记中的备用 URL 必须是绝对的。替换它们以避免爬网问题和页面语言检测不当。
+ERROR_HREFLANG_RELATIVE_URL: hreflang 使用相对 URL 的页面
+ERROR_HREFLANG_RELATIVE_URL_DESC: 页面在 hreflang 值中使用了相对 URL。hreflang 标签中的备用 URL 必须是绝对 URL，请替换它们以避免爬取问题和语言识别错误。
 ERROR_CANONICAL_MISMATCH: 规范不匹配
-ERROR_CANONICAL_MISMATCH_DESC: HTML 代码和 HTTP 标头中具有不同规范 URL 的页面。在 HTML 代码和 HTTP 标头中设置不同的规范 URL 会造成不一致，并且可能会混淆搜索引擎，从而可能导致搜索引擎排名和可见性降低。
-ERROR_MISSING_HSTS: 缺少 HSTS 标头
-ERROR_MISSING_HSTS_DESC: 没有 HSTS 标头的页面。缺少 HTTP 严格传输安全标头会使网站更容易受到安全威胁，这可能会在用户安全性和可信度方面影响 SEO。
+ERROR_CANONICAL_MISMATCH_DESC: HTML 代码和 HTTP 响应头中设置了不同的 canonical URL。这种不一致可能会混淆搜索引擎，并降低搜索可见性。
+ERROR_MISSING_HSTS: 缺少 HSTS 响应头
+ERROR_MISSING_HSTS_DESC: 缺少 HSTS 响应头的页面更容易受到安全威胁，可能影响用户信任和 SEO 表现。
 ERROR_MISSING_CSP: 缺少内容安全策略
-ERROR_MISSING_CSP_DESC: 缺少 CSP（内容安全策略）HTML 元标记或 HTTP 标头的页面会增加安全威胁的脆弱性，可能导致恶意内容或损害用户体验，而搜索引擎可能会对此进行惩罚。
-ERROR_CONTENT_TYPE_OPTIONS: 缺少内容类型选项
-ERROR_CONTENT_TYPE_OPTIONS_DESC: 缺少 X-Content-Type-Options 标头的页面会使网站面临内容类型安全风险，从而导致潜在的 SEO 处罚和不安全的用户体验。
+ERROR_MISSING_CSP_DESC: 缺少 CSP（内容安全策略）HTML 元标签或 HTTP 响应头的页面更容易受到安全威胁，可能损害用户体验并影响 SEO。
+ERROR_CONTENT_TYPE_OPTIONS: 缺少 X-Content-Type-Options 响应头
+ERROR_CONTENT_TYPE_OPTIONS_DESC: 缺少 X-Content-Type-Options 响应头的页面可能面临内容类型安全风险，并影响用户体验。
 ERROR_LARGE_IMAGE: 大图像
 ERROR_LARGE_IMAGE_DESC: 大图像会降低网页的加载速度，由于加载时间增加而对用户体验和 SEO 排名产生负面影响。仅在必要时考虑使用大图像，并将其优化到合理的大小。
 ERROR_LONG_ALT_TEXT: 带有长替代文本的图像
 ERROR_LONG_ALT_TEXT_DESC: 图像的页面在 alt 属性中包含长文本。图像的 alt 属性中包含较长的文本可能会导致更难理解图像的内容和用途。尽量保持替代文本简短、切中要点。
 ERROR_MULTIPLE_TITLES: 多个标题标签
-ERROR_MULTIPLE_TITLES_DESC: 标题部分具有多个标题标签的页面。 HTML 标头中包含多个标题标签可能会混淆搜索引擎，从而损害 SEO，因为它会使页面内容更难以理解。
+ERROR_MULTIPLE_TITLES_DESC: HTML head 部分包含多个标题标签。多个标题标签可能会混淆搜索引擎，使页面内容更难理解，从而影响 SEO。
 ERROR_MULTIPLE_DESCRIPTIONS: 多个描述元标签
-ERROR_MULTIPLE_DESCRIPTIONS_DESC: 标题部分具有多个描述元标记的页面。 HTML 标头中包含多个描述元标记可能会混淆搜索引擎，从而损害 SEO，因为它会使理解页面内容变得更加困难。
-ERROR_PAGE_DEPTH: 高深度
-ERROR_PAGE_DEPTH_DESC: 高深度的页面可能会对搜索引擎优化和用户体验产生负面影响，因为它们对搜索引擎和用户的访问都具有挑战性，可能导致搜索结果的可见性降低和不太直观的浏览体验。
-ERROR_MULTIPLE_LANG_REFERENCE: 多语言参考
+ERROR_MULTIPLE_DESCRIPTIONS_DESC: HTML head 部分包含多个描述元标签。多个描述元标签可能会混淆搜索引擎，使页面内容更难理解，从而影响 SEO。
+ERROR_PAGE_DEPTH: 页面层级过深
+ERROR_PAGE_DEPTH_DESC: 层级过深的页面对搜索引擎和用户都更难访问，可能影响搜索可见性和浏览体验。
+ERROR_MULTIPLE_LANG_REFERENCE: 多语言引用冲突
 ERROR_MULTIPLE_LANG_REFERENCE_DESC: hreflang 标签中引用多种语言的页面可能会混淆搜索引擎，导致语言索引不正确，从而对 SEO 和用户体验产生负面影响。
 ERROR_DUPLICATED_CONTENT: 重复的内容
-ERROR_DUPLICATED_CONTENT_DESC: 具有完全相同内容的页面可能会让搜索引擎感到困惑，并使它们难以确定最相关的页面，从而导致索引问题、排名稀释和抓取预算的浪费。
-ERROR_EXTERNAL_LINK_REDIRECT: 具有重定向 URL 的外部链接的页面
+ERROR_DUPLICATED_CONTENT_DESC: 具有完全相同内容的页面可能会让搜索引擎感到困惑，并使它们难以确定最相关的页面，从而导致索引问题、排名稀释和爬取预算浪费。
+ERROR_EXTERNAL_LINK_REDIRECT: 外部链接指向重定向 URL 的页面
 ERROR_EXTERNAL_LINK_REDIRECT_DESC: 重定向页面的外部链接不会影响您网站的搜索引擎排名，但会影响用户体验。要修复此问题，请将链接替换为其最终目的地。
 ERROR_EXTERNAL_LINK_BROKEN: 外部链接损坏的页面
 ERROR_EXTERNAL_LINK_BROKEN_DESC: 损坏的外部链接不会影响网站的搜索引擎排名，但可能会引导用户访问不存在的页面，从而使用户感到沮丧。通过删除链接或使用正确的 URL 更新链接来修复此问题。
-ERROR_TIMEOUT: 暂停
-ERROR_TIMEOUT_DESC: 当我们的爬虫尝试访问它们时超时的页面。发生这种情况时，搜索引擎爬网程序可能无法访问内容并为其编制索引，这表明存在潜在的服务器问题或阻碍搜索结果可见性的临时问题。
+ERROR_TIMEOUT: 请求超时
+ERROR_TIMEOUT_DESC: 爬虫访问这些页面时发生超时。搜索引擎爬虫也可能因此无法访问和索引内容，这通常意味着存在服务器性能或网络可达性问题。
 ERROR_UNDERSCORE_URL: 带有下划线字符的 URL
 ERROR_UNDERSCORE_URL_DESC: 通常不建议在 URL 中使用下划线字符，因为某些搜索引擎会忽略它们并将该部分视为单个单词。使用破折号作为单词分隔符。
-ERROR_SLOW_TTFB: 到达第一个字节的时间较慢
-ERROR_SLOW_TTFB_DESC: 第一个字节的时间过慢会对用户体验产生负面影响，并通过导致页面加载时间更长而损害 SEO，因为某些搜索引擎将页面速度作为排名因素考虑在内。
+ERROR_SLOW_TTFB: 首字节时间较慢
+ERROR_SLOW_TTFB_DESC: TTFB（首字节时间）过慢会延长页面加载时间，影响用户体验，并可能损害 SEO 表现。
 ERROR_HTTP_FORM: HTTP 页面上的表单
 ERROR_HTTP_FORM_DESC: 带有表单的 HTTP 页面。 HTTP URL 上的表单会损害安全性，降低用户信任度和 SEO 排名。确保您的表单位于 HTTPS 页面上。
-ERROR_INSECURE_FORM: 不安全的形式
+ERROR_INSECURE_FORM: 不安全的表单
 ERROR_INSECURE_FORM_DESC: 包含带有 HTTP 操作 URL 的表单的页面。带有 HTTP 操作 URL 的表单会使数据容易被拦截、降低信任度、触发浏览器警告并对 SEO 排名产生负面影响。
 ERROR_SPACE_URL: 包含空格的 URL
 ERROR_SPACE_URL_DESC: URL 中包含空格字符可能会导致索引问题和链接损坏，从而对 SEO 和用户体验产生负面影响。应该使用连字符而不是空格作为单词分隔符。
@@ -432,19 +432,19 @@ ERROR_NOIMAGEINDEX_DESC: robots 元标记中的 noimageindex 规则可防止搜�
 ERROR_PICTURE_MISSONG_IMG: 图片缺少 img 元素的页面
 ERROR_PICTURE_MISSONG_IMG_DESC: 使用缺少 img 元素的图片 HTML 元素的页面。这可能会导致图像无法在浏览器中正确显示，并导致搜索引擎图像索引问题。
 ERROR_METAS_IN_BODY: 文档正文中带有元标记的页面
-ERROR_METAS_IN_BODY_DESC: 文档正文中具有元标记的页面。元标记必须放置在文档的头部，否则它们可能会被浏览器和搜索引擎忽略，从而导致可索引性问题。
+ERROR_METAS_IN_BODY_DESC: 页面在文档正文中包含元标签。元标签必须放置在 HTML head 部分，否则可能被浏览器和搜索引擎忽略，从而导致可索引性问题。
 ERROR_NOSNIPPET: 带有 nosnippet 指令的页面
 ERROR_NOSNIPPET_DESC: nosnippet 或 max-snippet:0 指令告诉搜索引擎不要在搜索结果中显示文本片段或视频预览。查看这些页面以确保这是所需的行为。
 ERROR_IMG_SIZE_ATTR: 包含缺少尺寸属性的图像的页面
 ERROR_IMG_SIZE_ATTR_DESC: 不设置图像的大小属性可能会导致页面加载时布局发生变化，这可能会对用户体验和 SEO 产生负面影响。确保您的图像具有相应的尺寸属性。
-ERROR_INCORRECT_MEDIA_TYPE: 媒体类型不正确的 URL
-ERROR_INCORRECT_MEDIA_TYPE_DESC: MIME 类型不正确的 URL 可能会导致浏览器误解或无法呈现内容，从而损害 SEO，从而影响用户体验和搜索引擎索引。
+ERROR_INCORRECT_MEDIA_TYPE: MIME 类型不正确的 URL
+ERROR_INCORRECT_MEDIA_TYPE_DESC: MIME 类型不正确的 URL 可能会导致浏览器误解或无法呈现内容，影响用户体验和搜索引擎索引。
 ERROR_DUPLICATED_ID: 包含具有重复 ID 的元素的页面
 ERROR_DUPLICATED_ID_DESC: 具有重复 ID 的元素会混淆辅助技术和 JavaScript，从而导致导航问题和不可预测的行为。这可能会影响用户体验和搜索引擎优化。确保 ID 是唯一的。
-ERROR_MISSING_VIEWPORT: 页面缺少视口元标记
-ERROR_MISSING_VIEWPORT_DESC: 缺少视口元标记的网页将无法在移动设备上正确显示，从而导致糟糕的用户体验和搜索引擎结果中较低的排名。
+ERROR_MISSING_VIEWPORT: 页面缺少 viewport 元标签
+ERROR_MISSING_VIEWPORT_DESC: 缺少 viewport 元标签的页面无法在移动设备上正确显示，可能导致较差的用户体验和较低的搜索排名。
 ERROR_DOM_SIZE: DOM 大小过大的 HTML 文档
-ERROR_DOM_SIZE_DESC: 具有高 DOM 大小的页面会减慢页面加载时间，并使搜索引擎更难有效地抓取和索引内容。通过删除不必要的元素并尽量减少嵌套标签的使用来简化 HTML 结构。
+ERROR_DOM_SIZE_DESC: DOM 过大的页面会减慢加载速度，并让搜索引擎更难高效爬取和索引内容。请删除不必要的元素，并尽量减少标签嵌套来简化 HTML 结构。
 ERROR_PAGINATION_LINKS: 分页 URL 未链接
 ERROR_PAGINATION_LINKS_DESC: 拥有 link rel="next" 和 link rel="prev" 标签而正文中没有相应的链接会使搜索引擎感到困惑，导致索引不良和令人沮丧的导航体验。
 ERROR_LOCALHOST_LINKS: 带有本地主机链接的网页
