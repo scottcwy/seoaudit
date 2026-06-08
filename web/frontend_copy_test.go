@@ -79,7 +79,7 @@ func TestChineseResultPagesAvoidMachineTranslatedSeoTerms(t *testing.T) {
 	}
 }
 
-func TestCrawlProgressUsesTailwindGreenToken(t *testing.T) {
+func TestCrawlProgressUsesHomeGreenToken(t *testing.T) {
 	vars, err := os.ReadFile("css/vars.css")
 	if err != nil {
 		t.Fatalf("read vars css: %v", err)
@@ -89,11 +89,11 @@ func TestCrawlProgressUsesTailwindGreenToken(t *testing.T) {
 		t.Fatalf("read progress css: %v", err)
 	}
 
-	if !strings.Contains(string(vars), "--tailwind-green: oklch(0.723 0.219 149.579)") {
-		t.Fatal("vars.css does not define the Tailwind green-500 token")
+	if !strings.Contains(string(vars), "--crawler-section-color: var(--secondary)") {
+		t.Fatal("vars.css does not map the crawler color to the home green token")
 	}
-	if !strings.Contains(string(progress), "background: var(--tailwind-green)") {
-		t.Fatal("progress.css does not use the Tailwind green token for the progress bar")
+	if !strings.Contains(string(progress), "background: var(--crawler-section-color)") {
+		t.Fatal("progress.css does not use the crawler color token for the progress bar")
 	}
 }
 

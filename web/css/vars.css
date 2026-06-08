@@ -40,8 +40,8 @@
 	--main-section-color: var(--primary);
 	--secondary-section-color: var(--secondary);
 	--tertiary-section-color: var(--secondary);
-	--crawler-section-color: var(--tailwind-green);
-	--crawler-section-secondary-color: color-mix(in oklch, var(--tailwind-green) 17%, var(--background));
+	--crawler-section-color: var(--secondary);
+	--crawler-section-secondary-color: color-mix(in oklch, var(--secondary) 17%, var(--background));
 	--row-issue-color: color-mix(in oklch, var(--secondary) 14%, var(--card));
 
 	--issues-critical-highlight: var(--destructive);
@@ -97,8 +97,8 @@
 	--main-section-color: var(--primary);
 	--secondary-section-color: var(--secondary);
 	--tertiary-section-color: var(--secondary);
-	--crawler-section-color: var(--tailwind-green);
-	--crawler-section-secondary-color: color-mix(in oklch, var(--tailwind-green) 18%, var(--background));
+	--crawler-section-color: var(--secondary);
+	--crawler-section-secondary-color: color-mix(in oklch, var(--secondary) 18%, var(--background));
 	--row-issue-color: color-mix(in oklch, var(--secondary) 16%, var(--card));
 
 	--issues-critical-highlight: var(--destructive);

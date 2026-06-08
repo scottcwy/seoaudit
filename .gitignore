@@ -26,6 +26,7 @@ go.work.sum
 
 # env file
 .env
+.DS_Store
 
 # Ignore everything in build/* except .gitkeep
 /build/*/*
@@ -45,3 +46,9 @@ archive/*
 web/static/*
 !web/static/favicon.ico
 !web/static/robots.txt
+
+# Local browser automation artifacts
+.playwright-mcp/
+
+# Raw local font package; committed app fonts live in web/fonts.
+Nexa/
